@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia Completo sobre Rescisão Trabalhista no Brasil: Direitos, Verbas e Conferência</title>
+  <meta name="description" content="Entenda de forma clara e aprofundada como funciona a rescisão trabalhista no Brasil, quais são as modalidades de desligamento, verbas devidas, descontos legais, prazos e planejamento financeiro.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Guia Completo sobre Rescisão Trabalhista no Brasil">
+  <meta property="og:description" content="Direitos, modalidades de desligamento, cálculo das verbas rescisórias, descontos, prazos e conferência segura.">
+  <meta property="og:locale" content="pt_BR">
+  <style>
+    :root {
+      --navy: #0f2942;
+      --navy-soft: #1b3f63;
+      --emerald: #0d7a5f;
+      --emerald-light: #e6f4ef;
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --border: #dfe5ec;
+      --text: #1f2937;
+      --muted: #526071;
+      --callout-bg: #f0f5fa;
+      --shadow-sm: 0 2px 10px rgba(15, 41, 66, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 41, 66, 0.08);
+      --radius: 14px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.8;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--navy), var(--emerald));
+      z-index: 1000;
+      transition: width 0.08s linear;
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, #0b1f33 0%, #14375a 60%, #0d5c4c 100%);
+      color: #ffffff;
+      padding: 64px 24px 88px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .site-header::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -60px -10%;
+      height: 120px;
+      background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0) 70%);
+      pointer-events: none;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #e6f4ef;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.2;
+      margin: 0 0 18px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.015em;
+    }
+
+    .lead {
+      font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.88);
+      margin: 0 0 24px;
+      max-width: 720px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.78);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      padding-top: 18px;
+    }
+
+    .page-shell {
+      max-width: 880px;
+      margin: -48px auto 64px;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .article-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow-md);
+      padding: clamp(26px, 5vw, 56px);
+    }
+
+    .hero-figure {
+      margin: 0 0 34px;
+    }
+
+    .article-figure {
+      margin: 34px 0;
+    }
+
+    .hero-figure img,
+    .article-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    figcaption {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+      text-align: center;
+      font-style: italic;
+    }
+
+    .toc {
+      background: var(--callout-bg);
+      border: 1px solid #d5e2ee;
+      border-left: 4px solid var(--navy);
+      border-radius: 12px;
+      padding: 22px 26px;
+      margin: 0 0 36px;
+    }
+
+    .toc-title {
+      font-weight: 700;
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      margin: 0 0 12px;
+    }
+
+    .toc ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 8px 20px;
+    }
+
+    .toc a {
+      color: var(--navy-soft);
+      text-decoration: none;
+      font-size: 15px;
+      line-height: 1.45;
+      display: inline-block;
+      transition: color 0.15s ease;
+    }
+
+    .toc a:hover {
+      color: var(--emerald);
+      text-decoration: underline;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.45rem, 2.6vw, 1.85rem);
+      color: var(--navy);
+      margin: 46px 0 16px;
+      line-height: 1.3;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #edf2f7;
+    }
+
+    h3 {
+      font-size: 1.18rem;
+      color: var(--navy-soft);
+      margin: 28px 0 10px;
+      line-height: 1.4;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 18px;
+      text-align: left;
+    }
+
+    ul.clean-list {
+      margin: 14px 0 22px;
+      padding-left: 22px;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 10px;
+      padding-left: 4px;
+    }
+
+    a {
+      color: var(--emerald);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+
+    a:hover {
+      color: var(--navy);
+    }
+
+    .callout {
+      background: var(--emerald-light);
+      border: 1px solid #b9dfd2;
+      border-left: 4px solid var(--emerald);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 28px 0;
+    }
+
+    .callout strong {
+      color: #095844;
+    }
+
+    .resource-box {
+      background: linear-gradient(135deg, #f3f7fb 0%, #eaf5f1 100%);
+      border: 1px solid #cfe0dc;
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin: 34px 0;
+      text-align: left;
+    }
+
+    .resource-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      margin-bottom: 8px;
+    }
+
+    .resource-box p {
+      margin: 0 0 12px;
+    }
+
+    .resource-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 26px 0 32px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 15px;
+      background: #ffffff;
+    }
+
+    thead {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    tbody tr:hover {
+      background: #eff6f4;
+    }
+
+    .faq-group {
+      margin: 22px 0 30px;
+    }
+
+    details {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      background: #fbfcfe;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    details[open] {
+      border-color: var(--emerald);
+      background: #ffffff;
+    }
+
+    summary {
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 20px;
+      color: var(--emerald);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin: 12px 0 2px;
+      color: #334155;
+    }
+
+    .site-footer {
+      max-width: 880px;
+      margin: 0 auto 48px;
+      padding: 0 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .back-top {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--navy-soft);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .back-top:hover {
+      color: var(--emerald);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .site-header {
+        padding: 46px 18px 72px;
+      }
+
+      .article-card {
+        padding: 22px 18px;
+        border-radius: 14px;
+      }
+
+      body {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body id="topo">
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="eyebrow">Direito Trabalhista Brasileiro</span>
+      <h1>Guia Completo sobre Rescisão Trabalhista no Brasil: Direitos, Modalidades, Verbas e Planejamento</h1>
+      <p class="lead">Um panorama aprofundado e acessível para compreender cada etapa do encerramento do contrato de trabalho, conferir valores com segurança e tomar decisões conscientes durante a transição profissional.</p>
+      <div class="meta-row">
+        <span>Conteúdo informativo</span>
+        <span>Legislação trabalhista brasileira</span>
+        <span>Leitura completa e detalhada</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <article class="article-card">
+      <figure class="hero-figure">
+        <img src="images/hero-rescisao.jpg" alt="Ambiente corporativo iluminado com documentos contratuais, caneta e notebook sobre mesa de trabalho">
+        <figcaption>Compreender cada verba e documento do desligamento garante tranquilidade para trabalhadores e empregadores.</figcaption>
+      </figure>
+
+      <nav class="toc" aria-label="Sumário do artigo">
+        <p class="toc-title">Neste guia você vai encontrar</p>
+        <ul>
+          <li><a href="#introducao">Panorama inicial sobre o encerramento do contrato</a></li>
+          <li><a href="#conceito">O que significa rescisão trabalhista na prática</a></li>
+          <li><a href="#modalidades">Principais modalidades de desligamento</a></li>
+          <li><a href="#verbas">Verbas rescisórias detalhadas</a></li>
+          <li><a href="#comparativo">Quadro comparativo de direitos</a></li>
+          <li><a href="#descontos">Descontos legais e deduções permitidas</a></li>
+          <li><a href="#documentos">Documentos obrigatórios e prazos de pagamento</a></li>
+          <li><a href="#seguro">Seguro-desemprego e critérios gerais</a></li>
+          <li><a href="#erros">Erros comuns na conferência do acerto</a></li>
+          <li><a href="#estabilidade">Situações de estabilidade provisória</a></li>
+          <li><a href="#beneficios">Benefícios corporativos durante a saída</a></li>
+          <li><a href="#conferencia">Uso consciente de calculadoras online</a></li>
+          <li><a href="#planejamento">Planejamento financeiro pós-desligamento</a></li>
+          <li><a href="#perguntas">Perguntas frequentes</a></li>
+        </ul>
+      </nav>
+
+      <section id="introducao">
+        <h2>Panorama inicial sobre o encerramento do contrato</h2>
+        <p>Encerrar um ciclo profissional costuma ser um momento carregado de dúvidas práticas, emoções e decisões importantes. Independentemente de a saída ter partido da empresa, do próprio colaborador ou de uma conversa madura entre as partes, conhecer com clareza as regras que regem a rescisão trabalhista no Brasil é indispensável para evitar surpresas desagradáveis e garantir que tudo seja conduzido com respeito e transparência.</p>
+        <p>Na rotina das relações formais de emprego, muitos profissionais assinam papéis de desligamento sem compreender exatamente o que compõe o valor final recebido, por que certos descontos aparecem no demonstrativo ou qual é o prazo legal para que o dinheiro esteja disponível em conta. Da mesma forma, pequenas empresas e gestores enfrentam desafios semelhantes ao organizar folhas complementares, emitir guias oficiais e respeitar prazos rigorosos.</p>
+        <p>Quando alguém precisa conferir uma estimativa preliminar antes de conversar com o setor de recursos humanos ou buscar orientação especializada, páginas informativas e ferramentas dedicadas ao tema cumprem um papel educativo muito valioso. Um exemplo prático de recurso em língua portuguesa voltado a esse acompanhamento está disponível em <a href="https://calculorescisao.net/rescisao-trabalhista/">https://calculorescisao.net/rescisao-trabalhista</a>, onde o interessado encontra uma visão organizada sobre o cálculo rescisório e os elementos que costumam entrar nessa conta.</p>
+        <p>Ao longo deste guia completo, você encontrará explicações claras sobre os tipos de desligamento reconhecidos pela legislação brasileira, o funcionamento de cada verba paga na rescisão, os descontos previstos em lei, a documentação obrigatória, os cuidados para identificar falhas no acerto e orientações de organização financeira para atravessar a transição profissional com serenidade.</p>
+      </section>
+
+      <section id="conceito">
+        <h2>O que significa rescisão trabalhista na prática</h2>
+        <p>A rescisão trabalhista é a formalização jurídica do término do vínculo empregatício entre uma pessoa trabalhadora e a organização contratante. Ela marca o encerramento das obrigações contínuas do dia a dia — como prestação de serviços e pagamento mensal de salário — e dá início à apuração dos valores acumulados até o último dia do contrato.</p>
+        <p>No Brasil, as relações formais de trabalho são estruturadas principalmente pela Consolidação das Leis do Trabalho, acompanhada de leis complementares, normas constitucionais e convenções coletivas firmadas por sindicatos de cada categoria profissional. Isso significa que, além das garantias gerais válidas para todo o território nacional, determinadas profissões podem contar com regras específicas sobre aviso prévio, adicionais, estabilidade provisória e multas compensatórias.</p>
+        <p>Vale destacar que a rescisão não diz respeito apenas ao depósito em dinheiro. Trata-se de um conjunto de atos administrativos e legais que envolve a atualização do registro profissional, a entrega de comprovantes para saque de benefícios, a realização do exame médico demissional e a quitação correta de encargos previdenciários e fiscais. Quando cada etapa é cumprida com atenção, ambos os lados saem protegidos e com segurança jurídica.</p>
+        <p>Outro ponto essencial é compreender que o motivo do desligamento define o desenho completo do acerto. Duas pessoas com o mesmo salário, a mesma função e o mesmo tempo de casa podem receber valores bastante diferentes caso uma tenha sido dispensada sem justa causa e a outra tenha apresentado pedido de demissão. Por isso, o primeiro passo para entender qualquer cálculo é identificar exatamente qual modalidade foi aplicada ao término do vínculo.</p>
+      </section>
+
+      <section id="modalidades">
+        <h2>Principais modalidades de desligamento</h2>
+        <p>A legislação trabalhista brasileira contempla diferentes formas de encerrar um contrato formal de emprego. Cada uma delas responde a uma situação concreta da vida profissional e estabelece direitos e responsabilidades proporcionais. Conhecer essas diferenças ajuda tanto a evitar expectativas equivocadas quanto a reconhecer imediatamente se o encerramento está alinhado ao que foi acordado.</p>
+
+        <h3>Dispensa sem justa causa</h3>
+        <p>Ocorre quando a empresa decide encerrar o contrato por critérios administrativos, reestruturação interna, redução de custos ou mudança de planejamento, sem que haja falta grave atribuída ao colaborador. Por ser uma iniciativa do empregador que interrompe a fonte de renda do profissional, essa modalidade reúne a proteção financeira mais ampla da legislação.</p>
+        <p>Nessa hipótese, o trabalhador tem direito ao saldo de salário pelos dias trabalhados no mês, aviso prévio trabalhado ou indenizado, décimo terceiro salário proporcional, férias vencidas quando existentes e férias proporcionais acrescidas do terço constitucional. Também recebe a liberação do saldo depositado no Fundo de Garantia do Tempo de Serviço, acompanhada da multa rescisória de quarenta por cento sobre o montante recolhido ao longo do contrato, além da documentação para requerer o seguro-desemprego, caso preencha os requisitos legais.</p>
+
+        <h3>Pedido de demissão por iniciativa do trabalhador</h3>
+        <p>Acontece quando o próprio profissional escolhe encerrar o vínculo, seja para aceitar uma nova oportunidade, mudar de cidade, dedicar-se a projetos pessoais ou cursar uma nova formação. Como a decisão parte do colaborador, alguns mecanismos de proteção contra demissão involuntária deixam de ser devidos.</p>
+        <p>No pedido de demissão, permanecem garantidos o saldo de salário, o décimo terceiro salário proporcional e as férias vencidas ou proporcionais com o terço constitucional. Entretanto, não há pagamento da multa rescisória sobre o fundo de garantia, não ocorre liberação imediata do saldo dessa conta vinculada e não há acesso ao seguro-desemprego. Além disso, o colaborador deve cumprir o período de aviso prévio ou negociar a dispensa dele com o empregador; caso decida sair de imediato sem liberação formal, a empresa pode descontar o valor correspondente ao período não trabalhado.</p>
+
+        <h3>Demissão por acordo mútuo</h3>
+        <p>Introduzida pela reforma trabalhista brasileira, essa modalidade foi criada para dar legalidade e segurança a situações em que tanto a empresa quanto o profissional desejam encerrar o contrato de forma consensual. Antes dessa previsão, eram comuns arranjos informais arriscados; hoje existe um caminho transparente e reconhecido em lei.</p>
+        <p>No acordo mútuo, o trabalhador recebe saldo de salário, férias vencidas e proporcionais com o terço constitucional e décimo terceiro salário proporcional de maneira integral. Já o aviso prévio, quando indenizado, é pago pela metade, e a multa rescisória do fundo de garantia corresponde a vinte por cento do saldo depositado. O profissional pode movimentar até oitenta por cento do valor existente na conta vinculada, mas não tem direito ao seguro-desemprego nessa modalidade.</p>
+
+        <h3>Dispensa por justa causa</h3>
+        <p>Trata-se da penalidade mais severa da relação de emprego, aplicada exclusivamente quando o trabalhador comete falta grave prevista na legislação, capaz de quebrar a confiança necessária para a continuidade do vínculo. Exemplos discutidos na doutrina e na prática envolvem atos de improbidade, abandono de emprego, insubordinação grave ou violação de sigilo profissional.</p>
+        <p>Por exigir rigor máximo, a empresa deve comprovar de forma objetiva o ocorrido e respeitar princípios como proporcionalidade e imediatidade. Quando confirmada, a dispensa por justa causa restringe o acerto ao saldo de salário dos dias efetivamente trabalhados e às eventuais férias vencidas com o terço constitucional. Não há aviso prévio, não há pagamento de décimo terceiro proporcional nem de férias proporcionais, não existe multa rescisória e o acesso ao seguro-desemprego e ao saque imediato do fundo de garantia ficam bloqueados.</p>
+
+        <h3>Rescisão indireta</h3>
+        <p>Muitas pessoas desconhecem que a falta grave também pode partir do empregador. Quando a empresa descumpre obrigações fundamentais do contrato — como atrasar salários de forma reiterada, deixar de recolher encargos obrigatórios, expor o funcionário a condições degradantes ou aplicar tratamento desrespeitoso — o trabalhador pode pleitear a rescisão indireta.</p>
+        <p>Essa modalidade costuma ser reconhecida mediante avaliação formal, frequentemente na Justiça do Trabalho, para evitar decisões precipitadas e assegurar provas consistentes. Uma vez declarada, seus efeitos financeiros equivalem aos da dispensa sem justa causa, preservando todas as verbas rescisórias integrais, a multa de quarenta por cento sobre o fundo de garantia e a habilitação ao seguro-desemprego quando cabível.</p>
+
+        <h3>Encerramento de contrato por prazo determinado ou de experiência</h3>
+        <p>Contratos temporários e períodos de experiência possuem data de início e de encerramento previamente definidas. Quando chegam ao fim exatamente na data combinada, o trabalhador recebe saldo de salário, décimo terceiro salário proporcional e férias proporcionais com o terço constitucional, além de movimentar o fundo de garantia depositado no período, sem cobrança de multa rescisória nem aviso prévio.</p>
+        <p>A situação muda caso o desligamento aconteça antes do prazo combinado. Se a iniciativa de romper antecipadamente for da empresa sem motivo grave, costuma ser devida indenização equivalente à metade da remuneração que faltava até o término previsto, salvo quando houver cláusula expressa que transforme o regime em aviso prévio recíproco. Se o colaborador pedir saída antecipada, pode haver desconto compensatório proporcional limitado ao prejuízo comprovado, conforme as regras contratuais e legais aplicáveis.</p>
+      </section>
+
+      <section id="verbas">
+        <h2>Verbas rescisórias detalhadas</h2>
+        <p>Para conferir um demonstrativo de rescisão com confiança, vale entender o significado individual de cada rubrica. O Termo de Rescisão apresenta campos separados para proventos e descontos, e conhecer a lógica de cada parcela facilita perceber rapidamente se algo ficou fora da conta ou se foi lançado de maneira imprecisa.</p>
+
+        <h3>Saldo de salário</h3>
+        <p>O saldo de salário representa a remuneração correspondente aos dias efetivamente trabalhados no mês em que ocorre o desligamento. Se a pessoa permaneceu em atividade durante parte do mês antes de deixar a empresa, esse período deve ser quitado de forma proporcional ao salário mensal contratado, observando sempre eventuais faltas injustificadas ou adicionais fixos que integrem a remuneração habitual.</p>
+
+        <h3>Aviso prévio trabalhado e indenizado</h3>
+        <p>O aviso prévio tem a finalidade de evitar que uma das partes seja pega de surpresa pela interrupção súbita do contrato. Quando a empresa dispensa o profissional e opta por dispensá-lo do cumprimento presencial, paga o aviso prévio indenizado em dinheiro. Quando o aviso é trabalhado, o colaborador continua exercendo suas funções durante o período, com direito à redução diária da jornada ou à ausência em dias finais para buscar nova colocação profissional.</p>
+        <p>No Brasil, além do período mínimo de trinta dias, a legislação assegura um acréscimo proporcional ao tempo de serviço prestado à mesma empresa, somando três dias por ano completo trabalhado até o teto previsto em lei. Esse acréscimo também projeta seus efeitos sobre o cálculo do décimo terceiro salário proporcional e das férias proporcionais, detalhe que com frequência passa despercebido em conferências rápidas.</p>
+
+        <h3>Décimo terceiro salário proporcional</h3>
+        <p>A gratificação natalina é acumulada ao longo do ano civil. Cada mês em que o colaborador trabalha por pelo menos quinze dias gera direito a um avo do valor integral da remuneração. No desligamento, salvo em casos de justa causa, a empresa deve apurar todos os meses trabalhados naquele ano — somando também a projeção do aviso prévio indenizado — e quitar a fração correspondente descontando eventuais parcelas antecipadas anteriormente.</p>
+
+        <h3>Férias vencidas, proporcionais e terço constitucional</h3>
+        <p>As férias são divididas entre período aquisitivo, quando o trabalhador conquista o direito ao descanso, e período concessivo, quando a empresa deve conceder o afastamento remunerado. Se no momento do desligamento existir um período completo adquirido e ainda não usufruído, ele é pago como férias vencidas. Se o prazo concessivo já tiver ultrapassado o limite legal por culpa da empresa, pode incidir pagamento em dobro.</p>
+        <p>Já os meses acumulados em um novo período aquisitivo em andamento geram férias proporcionais, seguindo critério semelhante de fração mensal quando completada a fração mínima de dias trabalhados no mês. Tanto as férias vencidas quanto as proporcionais recebem sempre o acréscimo do terço constitucional, um adicional obrigatório que corresponde a um terço do valor base das férias.</p>
+
+        <h3>Fundo de Garantia do Tempo de Serviço e multa rescisória</h3>
+        <p>Durante todo o vínculo formal, o empregador deve depositar mensalmente um percentual equivalente a oito por cento da remuneração do trabalhador em uma conta vinculada do Fundo de Garantia do Tempo de Serviço, sem descontar esse valor do salário do empregado. Em contratos de aprendizagem, a alíquota diferenciada segue norma própria.</p>
+        <p>Na dispensa sem justa causa, além de autorizar o saque do montante acumulado, a empresa paga uma multa rescisória correspondente a quarenta por cento de todo o total depositado ao longo do contrato, mesmo que o trabalhador tenha realizado saques parciais em situações anteriores permitidas em lei. No acordo mútuo, a multa é reduzida pela metade, correspondendo a vinte por cento. Por isso, conferir o extrato completo da conta vinculada antes de assinar a rescisão é uma medida de prudência fundamental.</p>
+
+        <h3>Horas extras, adicionais, comissões e banco de horas</h3>
+        <p>A remuneração usada como base para o cálculo rescisório não se limita necessariamente ao salário fixo anotado no contrato. Quando o profissional recebe habitualmente adicional noturno, adicional de insalubridade, periculosidade, comissões sobre vendas, gorjetas, gratificações fixas ou realiza horas extras com frequência, essas parcelas costumam gerar reflexos sobre aviso prévio, férias, décimo terceiro e fundo de garantia.</p>
+        <p>Da mesma forma, quem participa de sistema de banco de horas deve verificar o saldo positivo acumulado até a data do desligamento. Horas positivas que não foram compensadas por folga durante o contrato precisam ser quitadas na rescisão como horas extras, respeitando o adicional mínimo legal ou o percentual mais vantajoso estabelecido na convenção coletiva da categoria.</p>
+      </section>
+
+      <figure class="article-figure">
+        <img src="images/acordo-trabalhista.jpg" alt="Profissional de recursos humanos e colaborador conversando calmamente sobre documentos em sala de reunião iluminada">
+        <figcaption>O diálogo transparente no momento do desligamento reduz conflitos e facilita a conferência dos documentos rescisórios.</figcaption>
+      </figure>
+
+      <section id="comparativo">
+        <h2>Quadro comparativo de direitos entre modalidades</h2>
+        <p>Visualizar as principais modalidades lado a lado ajuda a compreender rapidamente o que é mantido, reduzido ou excluído em cada cenário. O quadro abaixo resume as regras gerais da legislação trabalhista brasileira sem substituir particularidades previstas em convenções coletivas ou decisões judiciais.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Modalidade</th>
+                <th>Aviso prévio</th>
+                <th>Décimo terceiro e férias proporcionais</th>
+                <th>Multa e saque do fundo</th>
+                <th>Seguro-desemprego</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Dispensa sem justa causa</strong></td>
+                <td>Integral, trabalhado ou indenizado</td>
+                <td>Pagos integralmente com terço constitucional</td>
+                <td>Multa de quarenta por cento e saque integral</td>
+                <td>Permitido quando cumpridos os requisitos legais</td>
+              </tr>
+              <tr>
+                <td><strong>Pedido de demissão</strong></td>
+                <td>Cumprido pelo trabalhador ou sujeito a desconto</td>
+                <td>Pagos integralmente com terço constitucional</td>
+                <td>Sem multa e sem liberação imediata</td>
+                <td>Não disponível</td>
+              </tr>
+              <tr>
+                <td><strong>Acordo mútuo</strong></td>
+                <td>Metade quando indenizado</td>
+                <td>Pagos integralmente com terço constitucional</td>
+                <td>Multa de vinte por cento e saque parcial até oitenta por cento</td>
+                <td>Não disponível</td>
+              </tr>
+              <tr>
+                <td><strong>Dispensa por justa causa</strong></td>
+                <td>Não devido</td>
+                <td>Não devidos; permanecem apenas férias vencidas</td>
+                <td>Sem multa e sem liberação imediata</td>
+                <td>Não disponível</td>
+              </tr>
+              <tr>
+                <td><strong>Término regular de experiência</strong></td>
+                <td>Não devido</td>
+                <td>Pagos integralmente com terço constitucional</td>
+                <td>Sem multa, com liberação do saldo depositado</td>
+                <td>Não disponível</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="descontos">
+        <h2>Descontos legais e deduções permitidas</h2>
+        <p>É muito comum que o trabalhador se surpreenda ao comparar o valor bruto somado no termo rescisório com o valor líquido efetivamente depositado em conta bancária. Essa diferença ocorre por conta dos descontos obrigatórios previstos na legislação tributária e previdenciária, bem como de deduções contratuais válidas.</p>
+
+        <h3>Contribuição previdenciária oficial</h3>
+        <p>A contribuição para o Instituto Nacional do Seguro Social incide de forma progressiva sobre o saldo de salário e, em cálculo separado, sobre o décimo terceiro salário proporcional. Por outro lado, verbas de natureza indenizatória — como aviso prévio indenizado, férias indenizadas e a multa do fundo de garantia — não sofrem incidência dessa contribuição na rescisão.</p>
+
+        <h3>Retenção tributária na fonte</h3>
+        <p>O Imposto de Renda Retido na Fonte segue as faixas da tabela oficial e incide apenas sobre os rendimentos tributáveis, considerando as deduções legalmente permitidas, como a própria contribuição previdenciária e eventual pensão alimentícia ou dependentes cadastrados. Assim como ocorre com a previdência, o imposto sobre o décimo terceiro salário é apurado separadamente, com tributação exclusiva na fonte.</p>
+
+        <h3>Aviso prévio não cumprido e faltas injustificadas</h3>
+        <p>Quando o profissional pede demissão e decide encerrar as atividades imediatamente sem obter dispensa formal do aviso prévio, o empregador está autorizado a descontar o valor correspondente ao período não trabalhado. Da mesma forma, faltas injustificadas registradas durante o mês do desligamento afetam o saldo de salário e podem reduzir também os dias de férias proporcionais caso o número acumulado durante o período aquisitivo ultrapasse os limites previstos na lei.</p>
+
+        <h3>Benefícios, adiantamentos e limites legais</h3>
+        <p>Adiantamentos salariais realizados antes da demissão, coparticipação autorizada em planos de saúde, parcela legal do vale-transporte e empréstimos consignados com previsão contratual também podem constar nos descontos da rescisão. Ainda assim, a legislação impõe proteção ao trabalhador: o total de descontos no acerto final não pode ultrapassar o equivalente a uma remuneração mensal do empregado, evitando que o trabalhador saia com dívida líquida superior ao permitido nas verbas rescisórias.</p>
+      </section>
+
+      <section id="documentos">
+        <h2>Documentos obrigatórios e prazos de pagamento</h2>
+        <p>Além do pagamento correto, o encerramento do vínculo exige a entrega organizada de documentos que comprovam a extinção do contrato e viabilizam o acesso a benefícios sociais. Guardar cópias digitais e impressas de todo esse material evita dores de cabeça em processos futuros, financiamentos, aposentadoria ou novas admissões.</p>
+
+        <h3>Termo de Rescisão e demonstrativos complementares</h3>
+        <p>O Termo de Rescisão do Contrato de Trabalho é o documento central do desligamento. Ele discrimina dados pessoais, datas de admissão e saída, modalidade da rescisão, código de afastamento e todas as verbas pagas e descontadas. Junto com ele, devem ser entregues o Termo de Quitação ou Termo de Homologação, o comprovante de pagamento bancário e os demonstrativos atualizados de recolhimento do fundo de garantia.</p>
+
+        <h3>Guias para saque do fundo e seguro-desemprego</h3>
+        <p>Nos desligamentos que autorizam a retirada do fundo de garantia e a solicitação do seguro-desemprego, a empresa precisa comunicar corretamente o afastamento nos sistemas oficiais, liberar a chave de movimentação quando aplicável e entregar o requerimento preenchido do seguro-desemprego. Sem essa liberação adequada, o trabalhador enfrenta atrasos desnecessários mesmo tendo direito aos recursos.</p>
+
+        <h3>Exame médico demissional e registro profissional</h3>
+        <p>O exame médico demissional avalia as condições de saúde do colaborador ao final do vínculo, documentando que ele está apto no momento da saída ou apontando situações que exigem atenção especial. Além disso, a baixa do contrato deve ser registrada corretamente na Carteira de Trabalho digital ou física, respeitando inclusive a projeção do aviso prévio indenizado quando for o caso.</p>
+
+        <h3>Prazo legal para quitação das verbas</h3>
+        <p>Pela regra geral atualmente vigente na legislação trabalhista brasileira, a empresa dispõe de até dez dias corridos contados a partir do término do contrato para efetuar o pagamento integral das verbas rescisórias e entregar os documentos que comprovam a comunicação da extinção contratual. O pagamento pode ser realizado em dinheiro, depósito bancário ou transferência identificada, conforme o acordo e a rotina administrativa.</p>
+        <p>Quando o empregador ultrapassa esse prazo sem culpa do trabalhador, a legislação prevê uma multa em favor do empregado equivalente ao valor de um salário mensal, além de eventuais penalidades administrativas. Por essa razão, é fundamental registrar a data exata do último dia do contrato e acompanhar atentamente o comprovante da transferência.</p>
+      </section>
+
+      <section id="seguro">
+        <h2>Seguro-desemprego e critérios gerais</h2>
+        <p>O seguro-desemprego é uma assistência financeira temporária destinada ao trabalhador dispensado sem justa causa ou por rescisão indireta que se encontra involuntariamente fora do mercado formal. Ele ajuda a manter o equilíbrio do orçamento doméstico enquanto o profissional busca recolocação ou requalificação.</p>
+        <p>Para ter acesso ao benefício, não basta apenas ter sido demitido sem justa causa. O solicitante precisa comprovar tempo mínimo de trabalho formal nos meses anteriores à dispensa — exigência que varia conforme a quantidade de vezes em que já recorreu ao benefício —, não pode possuir renda própria suficiente para o sustento familiar nem estar recebendo outro benefício previdenciário de prestação continuada, salvo exceções previstas em lei, como pensão por morte ou auxílio-acidente.</p>
+        <p>A quantidade de parcelas pagas depende do tempo trabalhado nos meses anteriores e do histórico de solicitações anteriores. O pedido pode ser feito por meio dos canais digitais oficiais do governo ou em postos de atendimento autorizados, observando sempre o prazo máximo contado a partir da data da dispensa para não perder a janela de requerimento.</p>
+      </section>
+
+      <section id="erros">
+        <h2>Erros comuns na conferência da rescisão</h2>
+        <p>Mesmo empresas organizadas e departamentos pessoais experientes podem cometer falhas operacionais no fechamento de uma rescisão, sobretudo quando o profissional possui histórico longo, remuneração variável ou alterações recentes de salário. Revisar os detalhes com calma costuma fazer grande diferença no resultado final.</p>
+        <ul class="clean-list">
+          <li><strong>Desconsiderar a média de parcelas variáveis:</strong> deixar de incluir horas extras habituais, adicional noturno ou comissões no cálculo das férias proporcionais, do décimo terceiro e do aviso prévio reduz indevidamente o valor devido.</li>
+          <li><strong>Esquecer a projeção do aviso prévio proporcional:</strong> em contratos com vários anos de duração, o aviso prévio ampliado pode acrescentar um avo extra tanto no décimo terceiro salário quanto nas férias proporcionais.</li>
+          <li><strong>Ignorar depósitos atrasados do fundo de garantia:</strong> quando o trabalhador não consulta o extrato completo, pode deixar passar meses sem depósito ou perceber apenas tarde demais que a multa rescisória foi apurada sobre uma base menor do que a correta.</li>
+          <li><strong>Aplicar descontos acima do limite legal:</strong> somar débitos diversos sem respeitar o teto correspondente a uma remuneração mensal contraria a proteção básica prevista na legislação.</li>
+          <li><strong>Não observar normas coletivas da categoria:</strong> certas categorias profissionais têm aviso prévio diferenciado, estabilidade pré-aposentadoria, adicional de tempo de serviço ou gratificações próprias que prevalecem quando mais favoráveis ao trabalhador.</li>
+          <li><strong>Assinar sem ler e sem guardar cópias:</strong> receber a documentação sem revisar datas, motivo do desligamento e rubricas dificulta qualquer correção amigável posterior.</li>
+        </ul>
+        <div class="callout">
+          <strong>Orientação prática:</strong> caso você identifique alguma divergência entre os seus cálculos e o termo apresentado pela empresa, o caminho mais construtivo costuma ser solicitar um esclarecimento por escrito ao setor de recursos humanos antes de tomar medidas mais formais. Caso a dúvida permaneça, procurar o sindicato da categoria ou um profissional de direito trabalhista traz segurança adicional.
+        </div>
+      </section>
+
+      <section id="estabilidade">
+        <h2>Situações de estabilidade provisória que exigem atenção</h2>
+        <p>Antes de concluir qualquer dispensa sem justa causa, tanto a empresa quanto o colaborador devem verificar se existe alguma garantia temporária de manutenção do emprego. A legislação brasileira e diversas convenções coletivas protegem trabalhadores em momentos de maior vulnerabilidade, impedindo a demissão arbitrária durante períodos determinados.</p>
+        <p>Entre as hipóteses mais conhecidas estão a estabilidade gestacional desde a confirmação da gravidez até alguns meses após o parto, a estabilidade acidentária após afastamento relacionado ao trabalho com retorno ao posto, a proteção concedida a dirigentes sindicais e a representantes eleitos para a comissão interna de prevenção de acidentes. Além dessas garantias legais gerais, acordos coletivos de categoria frequentemente estabelecem estabilidade próxima à aposentadoria ou após retorno de licenças específicas.</p>
+        <p>Quando uma dispensa ocorre sem observar uma estabilidade vigente, a consequência costuma ser a reintegração ao cargo ou o pagamento de indenização correspondente ao período protegido, com todos os reflexos salariais e previdenciários. Conferir essa informação antes da assinatura evita impasses prolongados e protege o planejamento das duas partes.</p>
+      </section>
+
+      <section id="beneficios">
+        <h2>Transição de benefícios corporativos durante a saída</h2>
+        <p>Além das verbas financeiras registradas diretamente no termo de rescisão, muitos trabalhadores contam com benefícios adicionais no cotidiano profissional, como plano de saúde empresarial, assistência odontológica, vale-refeição, vale-alimentação, auxílio-creche ou previdência privada corporativa. Entender o destino de cada benefício após o último dia evita interrupções inesperadas no orçamento da família.</p>
+        <p>No caso do plano de saúde coletivo empresarial, a legislação de saúde suplementar permite que ex-colaboradores demitidos sem justa causa que contribuíam mensalmente com parte da mensalidade avaliem o direito de manter o plano por período proporcional ao tempo de vínculo, assumindo o pagamento integral do custo. Já os créditos já depositados em cartões de alimentação ou refeição referentes ao período trabalhado normalmente continuam disponíveis para uso conforme as regras do emissor.</p>
+        <p>Em relação à previdência privada patrocinada pela empresa, o desligamento abre espaço para escolher entre portabilidade para outro plano, autopatrocínio, resgate conforme as regras de tributação e carência do contrato ou manutenção do saldo investido. Revisar esses detalhes com calma no momento da saída preserva recursos acumulados ao longo de anos de dedicação.</p>
+      </section>
+
+      <figure class="article-figure">
+        <img src="images/planejamento-financeiro.jpg" alt="Mãos organizando pastas claras, caderno sem texto e calculadora minimalista sobre mesa iluminada">
+        <figcaption>Organizar documentos e reservas financeiras logo após o desligamento transforma um período de incerteza em uma transição planejada.</figcaption>
+      </figure>
+
+      <section id="conferencia">
+        <h2>Uso consciente de calculadoras online</h2>
+        <p>Nos últimos anos, calculadoras gratuitas de rescisão trabalhista se tornaram aliadas indispensáveis para trabalhadores que desejam chegar ao dia da assinatura já preparados. Elas permitem simular diferentes cenários — comparar um pedido de demissão com uma demissão sem justa causa ou um acordo mútuo, visualizar o impacto de férias vencidas e ter uma noção realista dos descontos obrigatórios.</p>
+        <p>Contudo, é importante usar essas ferramentas com discernimento. Um simulador oferece sempre uma estimativa educativa baseada exclusivamente nas informações preenchidas pelo usuário. Se houver variáveis complexas — como adicionais que mudaram ao longo do contrato, comissões sazonais, períodos de afastamento previdenciário, estabilidade provisória ou regras específicas de acordo coletivo — o cálculo oficial precisará considerar o histórico completo da folha de pagamento.</p>
+
+        <div class="resource-box">
+          <span class="resource-label">Referência útil para conferência</span>
+          <p>Se você deseja explorar informações diretas sobre verbas rescisórias e realizar uma estimativa inicial organizada em português, vale consultar a página <a href="https://calculorescisao.net/rescisao-trabalhista/">https://calculorescisao.net/rescisao-trabalhista</a> como ponto de apoio para comparar cada parcela do seu demonstrativo.</p>
+          <p>Utilize o resultado como referência para fazer perguntas objetivas ao setor de recursos humanos ou ao contador responsável, garantindo que todas as informações da sua carteira e dos seus contracheques estejam corretamente refletidas.</p>
+        </div>
+
+        <p>Para obter uma simulação mais próxima da realidade, separe previamente o último contracheque completo, a data exata de admissão, a data prevista de desligamento, o extrato atualizado do fundo de garantia, o registro de férias já gozadas e eventuais comprovantes de parcelas variáveis recebidas nos últimos meses. Quanto mais precisos forem os dados inseridos, mais fiel será a estimativa obtida.</p>
+      </section>
+
+      <section id="planejamento">
+        <h2>Planejamento financeiro pós-desligamento</h2>
+        <p>Receber uma quantia maior de uma só vez no momento da rescisão pode gerar uma falsa sensação de conforto temporário. Sem planejamento, parte significativa desse recurso acaba sendo consumida por gastos impulsivos ou compromissos fixos que não foram ajustados à nova realidade de renda.</p>
+        <p>A atitude mais prudente logo após a saída é mapear com clareza todas as despesas essenciais dos próximos meses, separando custos indispensáveis — como moradia, alimentação, transporte básico, energia e saúde — de despesas adiáveis ou assinaturas recorrentes que podem ser pausadas temporariamente. Em seguida, convém destinar o valor líquido da rescisão e eventuais parcelas de seguro-desemprego a uma reserva acessível, de baixo risco e com liquidez diária.</p>
+        <p>Quem possui dívidas com juros elevados pode avaliar se vale a pena quitar ou renegociar parte delas com desconto expressivo, mas sempre preservando um colchão mínimo capaz de sustentar a rotina até a conquista de uma nova oportunidade. Investir uma parcela modesta em atualização profissional, revisão de currículo e ampliação de contatos também costuma gerar retorno concreto em menos tempo.</p>
+        <p>Quando o desligamento ocorre por iniciativa própria ou mediante acordo planejado, o cuidado deve ser ainda maior, já que não há seguro-desemprego e, no caso do pedido de demissão, o fundo de garantia permanece bloqueado na conta vinculada. Nessas situações, iniciar a transição apenas com reserva consolidada ou com a nova colocação formalizada evita pressões financeiras desnecessárias.</p>
+      </section>
+
+      <section id="perguntas">
+        <h2>Perguntas frequentes sobre rescisão trabalhista</h2>
+        <div class="faq-group">
+          <details>
+            <summary>Quem pede demissão perde todos os direitos trabalhistas?</summary>
+            <p>Não. O profissional que pede demissão continua recebendo saldo de salário, décimo terceiro salário proporcional e férias vencidas ou proporcionais acrescidas do terço constitucional. O que deixa de ser devido são o aviso prévio indenizado pelo empregador, a multa rescisória, o saque imediato do fundo de garantia e o acesso ao seguro-desemprego.</p>
+          </details>
+
+          <details>
+            <summary>A empresa pode atrasar o pagamento da rescisão por motivos internos?</summary>
+            <p>Não. A legislação estabelece prazo de até dez dias corridos após o término do contrato para quitar as verbas rescisórias e entregar os documentos do desligamento. Dificuldades administrativas internas não afastam a multa prevista em lei para o caso de atraso injustificado.</p>
+          </details>
+
+          <details>
+            <summary>É obrigatório fazer a homologação da rescisão no sindicato?</summary>
+            <p>Desde a reforma trabalhista, a homologação obrigatória em sindicato deixou de ser exigência legal geral. Mesmo assim, muitas convenções coletivas mantêm a previsão de conferência sindical como garantia adicional. Por isso, sempre vale checar a norma coletiva da sua categoria profissional.</p>
+          </details>
+
+          <details>
+            <summary>Assinar o Termo de Rescisão impede reclamar diferenças depois?</summary>
+            <p>Não impede. A assinatura comprova o recebimento dos valores discriminados naquele documento, mas não elimina o direito de questionar eventuais erros de cálculo, omissões ou verbas não pagas dentro dos prazos legais de prescrição trabalhista. Sempre que perceber alguma inconsistência, é recomendável registrar uma ressalva ou buscar orientação especializada.</p>
+          </details>
+
+          <details>
+            <summary>O aviso prévio indenizado entra no cálculo de férias e décimo terceiro?</summary>
+            <p>Sim. Na dispensa sem justa causa, o período correspondente ao aviso prévio indenizado integra o tempo de serviço para fins de rescisão, podendo acrescentar fração proporcional tanto no décimo terceiro salário quanto nas férias proporcionais, além da incidência correspondente sobre o fundo de garantia.</p>
+          </details>
+
+          <details>
+            <summary>Quem tem contrato de experiência encerrado no prazo tem direito a seguro-desemprego?</summary>
+            <p>Não. Quando o contrato por prazo determinado ou de experiência termina normalmente na data previamente combinada, o trabalhador recebe saldo de salário, férias proporcionais com terço constitucional, décimo terceiro proporcional e movimenta o fundo de garantia do período, mas não se enquadra nas regras do seguro-desemprego por dispensa involuntária sem justa causa.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="conclusao">
+        <h2>Conclusão</h2>
+        <p>Compreender os mecanismos da rescisão trabalhista no Brasil transforma um momento delicado em um processo transparente e previsível. Conhecendo as modalidades de desligamento, a composição de cada verba rescisória, os descontos previstos em lei, a importância da documentação e os prazos oficiais, trabalhadores e empregadores conseguem encerrar vínculos com respeito mútuo e segurança jurídica.</p>
+        <p>Antes de finalizar qualquer desligamento, revise cuidadosamente seus comprovantes, confira os depósitos do fundo de garantia, utilize referências informativas confiáveis para checar sua estimativa e organize um plano financeiro realista para os meses seguintes. Informação clara é sempre o caminho mais seguro para proteger direitos, evitar conflitos desnecessários e começar a próxima etapa da carreira com tranquilidade.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Conteúdo de caráter estritamente informativo sobre a legislação trabalhista brasileira. Para situações específicas, convenções coletivas próprias ou divergências de cálculo, consulte o sindicato da sua categoria ou um profissional habilitado.</p>
+    <a class="back-top" href="#topo">Voltar ao topo</a>
+  </footer>
+
+  <script>
+    (function () {
+      var bar = document.getElementById("progressBar");
+      function updateProgress() {
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        var pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        bar.style.width = pct.toFixed(1) + "%";
+      }
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+    })();
+  </script>
+</body>
+</html>
